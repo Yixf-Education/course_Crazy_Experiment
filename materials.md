@@ -619,3 +619,4 @@
 * [早睡真的助减肥！两项研究：延长睡眠时间能减少能量摄入，每天多睡1小时=少摄入270kcal热量！且发现一新激素Raptin](https://mp.weixin.qq.com/s/R-cVUxSOAcFD6FGbwG8Ipg)
 * [胖就少穿点，健康「冻出来」？Nature：在这种气温「冻一冻」，既能延长寿命，延缓衰老，维持蛋白质稳态，又能改善代谢健康](https://mp.weixin.qq.com/s/7inNi-5BeXWw8dDHOsLs0g)
 * [哪一首歌，最能代表你的青春？多项研究：一代人真有一代人的BGM！17 岁左右的歌最难忘，音乐共鸣后藏着社会文化密码](https://mp.weixin.qq.com/s/bHynn3n9UX8DZK9sfk6D8A)
+* [他掰手指只掰左手不掰右手，坚持50年，发现了一个惊人的真相](https://mp.weixin.qq.com/s/7dz3zwyduJGk8ma59-aV4Q)
